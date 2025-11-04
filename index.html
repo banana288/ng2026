@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волшебство Нового Года 2026</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Базовые стили */
+        :root {
+            --gold: #D4AF37;
+            --gold-light: #F4E4A6;
+            --gold-dark: #B8860B;
+            --silver: #C0C0C0;
+            --crystal: #E8F4F8;
+            --deep-blue: #0A0E2A;
+            --midnight: #1A1F3C;
+            --sparkle: #FFFFFF;
+            --text: #F5F5F5;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            --glow: 0 0 20px rgba(212, 175, 55, 0.5);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, var(--deep-blue) 0%, var(--midnight) 100%);
+            color: var(--text);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 5rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            line-height: 1.2;
+        }
+        
+        h2 {
+            font-size: 3.5rem;
+            color: var(--gold);
+            position: relative;
+            display: inline-block;
+        }
+        
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+        
+        h3 {
+            font-size: 2.2rem;
+            color: var(--gold-light);
+        }
+        
+        p {
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            line-height: 1.8;
+        }
+        
+        /* Снегопад */
+        .snowflakes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 100;
+        }
+        
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: var(--crystal);
+            font-size: 1.5em;
+            opacity: 0.8;
+            text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+            animation: snowfall linear infinite;
+        }
+        
+        @keyframes snowfall {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Звездное небо */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        
+        .star {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            animation: twinkle 5s infinite;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
+        }
+        
+        /* Шапка */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: radial-gradient(ellipse at center, rgba(26, 31, 60, 0.7) 0%, rgba(10, 14, 42, 0.9) 70%);
+        }
+        
+        .header-content {
+            z-index: 10;
+            animation: fadeInUp 1.5s ease-out;
+            max-width: 900px;
+            padding: 0 20px;
+        }
+        
+        .header-title {
+            font-size: 5.5rem;
+            margin-bottom: 30px;
+            background: linear-gradient(to right, var(--gold-light), var(--gold), var(--gold-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: var(--glow);
+            position: relative;
+        }
+        
+        .header-title:after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 3px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+        }
+        
+        .header-subtitle {
+            font-size: 1.8rem;
+            margin-bottom: 40px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+        
+        /* Навигация */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 14, 42, 0.9);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 20px 0;
+            transition: all 0.4s ease;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        
+        nav.scrolled {
+            padding: 15px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: var(--gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 40px;
+        }
+        
+        .nav-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            transition: all 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--gold-light);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--gold);
+        }
+        
+        /* Кнопка */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: var(--deep-blue);
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            transition: all 0.4s ease;
+            box-shadow: var(--shadow);
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 100%);
+            z-index: -1;
+            transition: opacity 0.4s;
+            opacity: 0;
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .btn:hover:before {
+            opacity: 1;
+        }
+        
+        /* О Новом годе */
+        .about {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            text-align: center;
+            position: relative;
+        }
+        
+        .crystal-ball {
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle at 30% 30%, rgba(232, 244, 248, 0.8), rgba(192, 192, 192, 0.4));
+            border-radius: 50%;
+            position: relative;
+            margin: 0 auto;
+            box-shadow: 
+                inset 0 0 50px rgba(255, 255, 255, 0.5),
+                0 0 50px rgba(232, 244, 248, 0.5);
+            animation: float 6s ease-in-out infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+        
+        .crystal-ball:before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 40% 40%, transparent, rgba(255, 255, 255, 0.2));
+            border-radius: 50%;
+        }
+        
+        .crystal-content {
+            text-align: center;
+            z-index: 2;
+            position: relative;
+        }
+        
+        .crystal-content h3 {
+            color: var(--deep-blue);
+            margin-bottom: 15px;
+        }
+        
+        /* Традиции */
+        .traditions {
+            background: rgba(26, 31, 60, 0.5);
+            position: relative;
+        }
+        
+        .traditions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .tradition-card {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(26, 31, 60, 0.3) 100%);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .tradition-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        
+        .tradition-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        
+        .tradition-card:hover:before {
+            opacity: 1;
+        }
+        
+        .tradition-icon {
+            font-size: 4rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        /* Обратный отсчет */
+        .countdown {
+            text-align: center;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(26, 31, 60, 0.3) 100%);
+            padding: 80px 40px;
+            border-radius: 30px;
+            margin: 60px auto;
+            max-width: 1000px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .countdown:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+        
+        .countdown-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .countdown-timer {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .countdown-item {
+            background: rgba(10, 14, 42, 0.7);
+            border-radius: 15px;
+            padding: 30px 20px;
+            min-width: 130px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .countdown-item:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--gold), var(--gold-light));
+        }
+        
+        .countdown-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+        
+        .countdown-label {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            color: var(--gold-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Поздравления */
+        .greetings {
+            background: rgba(26, 31, 60, 0.5);
+            position: relative;
+        }
+        
+        .greeting-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .greeting-card {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(26, 31, 60, 0.3) 100%);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 350px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .greeting-card:before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            background: linear-gradient(45deg, var(--gold), transparent, var(--gold-light));
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        
+        .greeting-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .greeting-card:hover:before {
+            opacity: 0.1;
+        }
+        
+        .greeting-text {
+            font-style: italic;
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+            line-height: 1.8;
+            position: relative;
+        }
+        
+        .greeting-text:before, .greeting-text:after {
+            content: '"';
+            font-size: 3rem;
+            color: var(--gold);
+            position: absolute;
+            opacity: 0.5;
+        }
+        
+        .greeting-text:before {
+            top: -15px;
+            left: -10px;
+        }
+        
+        .greeting-text:after {
+            bottom: -40px;
+            right: -10px;
+        }
+        
+        .greeting-author {
+            font-weight: 600;
+            color: var(--gold);
+            text-align: right;
+            font-size: 1.2rem;
+        }
+        
+        /* Контакты */
+        .contact {
+            position: relative;
+        }
+        
+        .contact-content {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(26, 31, 60, 0.3) 100%);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 60px 50px;
+            margin: 0 auto;
+            max-width: 900px;
+            box-shadow: var(--shadow);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-top: 40px;
+        }
+        
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .form-group label {
+            margin-bottom: 10px;
+            font-weight: 500;
+            color: var(--gold-light);
+            font-size: 1.2rem;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            background: rgba(10, 14, 42, 0.7);
+            color: var(--text);
+            font-size: 1.1rem;
+            font-family: 'Cormorant Garamond', serif;
+            transition: all 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+        }
+        
+        .form-group textarea {
+            min-height: 180px;
+            resize: vertical;
+        }
+        
+        /* Подвал */
+        footer {
+            background: linear-gradient(to bottom, rgba(10, 14, 42, 0.9), rgba(5, 7, 21, 0.95));
+            padding: 80px 0 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--gold);
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-logo i {
+            margin-right: 15px;
+            font-size: 2.2rem;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 25px;
+        }
+        
+        .social-links a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            color: var(--gold-light);
+            font-size: 1.3rem;
+            transition: all 0.3s;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        
+        .social-links a:hover {
+            background: var(--gold);
+            color: var(--deep-blue);
+            transform: translateY(-5px);
+        }
+        
+        .footer-links {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .footer-links a {
+            color: var(--text);
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: color 0.3s;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .footer-links a:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold-light);
+        }
+        
+        .footer-links a:hover:after {
+            width: 100%;
+        }
+        
+        .copyright {
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            font-size: 1rem;
+            color: rgba(245, 245, 245, 0.7);
+        }
+        
+        /* Анимации */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+            100% {
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 1200px) {
+            h1 {
+                font-size: 4.5rem;
+            }
+            
+            h2 {
+                font-size: 3rem;
+            }
+            
+            .about-content {
+                gap: 40px;
+            }
+            
+            .crystal-ball {
+                width: 300px;
+                height: 300px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 4rem;
+            }
+            
+            .header-title {
+                font-size: 4.5rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .traditions-grid {
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            }
+            
+            .countdown-item {
+                min-width: 110px;
+            }
+            
+            .countdown-number {
+                font-size: 3rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-title {
+                font-size: 3.5rem;
+            }
+            
+            .header-subtitle {
+                font-size: 1.5rem;
+            }
+            
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: rgba(10, 14, 42, 0.95);
+                flex-direction: column;
+                padding: 30px 20px;
+                text-align: center;
+                backdrop-filter: blur(10px);
+                border-top: 1px solid rgba(212, 175, 55, 0.2);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .countdown-item {
+                min-width: 90px;
+                padding: 20px 15px;
+            }
+            
+            .countdown-number {
+                font-size: 2.5rem;
+            }
+            
+            .crystal-ball {
+                width: 250px;
+                height: 250px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            .header-title {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 2.5rem;
+            }
+            
+            h3 {
+                font-size: 1.8rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .about, .contact {
+                padding: 30px 20px;
+            }
+            
+            .countdown-item {
+                min-width: 70px;
+                padding: 15px 10px;
+            }
+            
+            .countdown-number {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                padding: 12px 30px;
+                font-size: 1.1rem;
+            }
+            
+            .contact-content {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Снегопад -->
+    <div class="snowflakes" id="snowflakes"></div>
+    
+    <!-- Звездное небо -->
+    <div class="stars" id="stars"></div>
+    
+    <!-- Навигация -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><i class="fas fa-crown"></i>Новый Год</a>
+            <ul class="nav-links">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О празднике</a></li>
+                <li><a href="#traditions">Традиции</a></li>
+                <li><a href="#countdown">Отсчет</a></li>
+                <li><a href="#greetings">Поздравления</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="mobile-menu" id="mobileMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Шапка -->
+    <header id="home">
+        <div class="header-content">
+            <h1 class="header-title">Волшебство Нового Года</h1>
+            <p class="header-subtitle">Пусть 2026 год принесёт в ваш дом счастье, благополучие и исполнение самых заветных желаний</p>
+            <a href="#about" class="btn">Исследовать магию</a>
+        </div>
+    </header>
+    
+    <!-- Основной контент -->
+    <main>
+        <!-- О Новом годе -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>О празднике</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Новый год — это не просто смена даты в календаре. Это волшебное время, когда стираются границы между реальностью и сказкой, когда даже взрослые начинают верить в чудеса.</p>
+                        <p>История празднования Нового года уходит корнями в глубокую древность. У каждого народа были свои традиции встречи нового года, но все они связывали это событие с надеждой на лучшее будущее.</p>
+                        <p>В современном мире Новый год объединяет людей разных культур и национальностей. Это праздник, который дарит нам возможность начать всё с чистого листа, простить старые обиды и загадать самые сокровенные желания.</p>
+                    </div>
+                    <div class="about-image">
+                        <div class="crystal-ball">
+                            <div class="crystal-content">
+                                <h3>2026</h3>
+                                <p>Год новых возможностей</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Традиции -->
+        <section id="traditions" class="traditions">
+            <div class="container">
+                <h2>Новогодние традиции</h2>
+                <div class="traditions-grid">
+                    <div class="tradition-card fade-in">
+                        <div class="tradition-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h3>Наряжать ёлку</h3>
+                        <p>Украшение новогодней ёлки — это целый ритуал, который создает особую атмосферу праздника. Каждая игрушка на ёлке хранит в себе историю и воспоминания.</p>
+                    </div>
+                    <div class="tradition-card fade-in">
+                        <div class="tradition-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>Дарить подарки</h3>
+                        <p>Выбор и вручение подарков — это искусство дарить радость. Самый ценный подарок — это внимание и забота о близких людях.</p>
+                    </div>
+                    <div class="tradition-card fade-in">
+                        <div class="tradition-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Праздничный стол</h3>
+                        <p>Новогоднее застолье — это не просто еда, а символ изобилия и благополучия в наступающем году. Каждое блюдо имеет свое символическое значение.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Обратный отсчет -->
+        <section id="countdown">
+            <div class="container">
+                <h2>До Нового года осталось:</h2>
+                <div class="countdown">
+                    <div class="countdown-content">
+                        <div class="countdown-timer">
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="days">00</div>
+                                <div class="countdown-label">Дней</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="hours">00</div>
+                                <div class="countdown-label">Часов</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="minutes">00</div>
+                                <div class="countdown-label">Минут</div>
+                            </div>
+                            <div class="countdown-item">
+                                <div class="countdown-number" id="seconds">00</div>
+                                <div class="countdown-label">Секунд</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Поздравления -->
+        <section id="greetings" class="greetings">
+            <div class="container">
+                <h2>Поздравления</h2>
+                <div class="greeting-cards">
+                    <div class="greeting-card fade-in">
+                        <p class="greeting-text">Пусть Новый год вам принесет<br>Здоровья, счастья и доход,<br>Улыбок, радости, веселья,<br>И исполнения желанья!</p>
+                        <p class="greeting-author">- Традиционное поздравление</p>
+                    </div>
+                    <div class="greeting-card fade-in">
+                        <p class="greeting-text">Желаю, чтобы в Новом году<br>Сбылось всё то, о чем мечтали,<br>Чтоб счастье было в доме вашем,<br>И чтобы грусть вас не встречала!</p>
+                        <p class="greeting-author">- Народное поздравление</p>
+                    </div>
+                    <div class="greeting-card fade-in">
+                        <p class="greeting-text">Пусть Новый год стучится в дом<br>С удачей, радостью, добром!<br>Желаю света и тепла,<br>Чтобы душа твоя цвела!</p>
+                        <p class="greeting-author">- Поздравление от команды сайта</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Контакты -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Свяжитесь с нами</h2>
+                <div class="contact-content">
+                    <p>Хотите поделиться своими новогодними традициями или задать вопрос? Напишите нам!</p>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Ваш email</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ваше новогоднее пожелание</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Отправить пожелание</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-snowflake"></i>Волшебный Новый Год
+                </div>
+                <div class="social-links">
+                    <a href="ttps://vk.com/lerkavs"><i class="fab fa-vk"></i></a>
+                    <a href="https://t.me/lerkavvl"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.instagram.com/valeriaaalims?igsh=ZzA1NTYyN3MyZ3c1&utm_source=qr"><i class="fab fa-instagram"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Главная</a>
+                    <a href="#about">О празднике</a>
+                    <a href="#traditions">Традиции</a>
+                    <a href="#countdown">Отсчет</a>
+                    <a href="#greetings">Поздравления</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Волшебный Новый Год. Все права защищены. Создано с ❄️ и ♥️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Создание снежинок
+        function createSnowflakes() {
+            const snowflakesContainer = document.getElementById('snowflakes');
+            const snowflakeCount = 150;
+            
+            for (let i = 0; i < snowflakeCount; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.classList.add('snowflake');
+                
+                // Разные символы снежинок для разнообразия
+                const snowflakeSymbols = ['❄', '❅', '❆', '•'];
+                const randomSymbol = snowflakeSymbols[Math.floor(Math.random() * snowflakeSymbols.length)];
+                snowflake.innerHTML = randomSymbol;
+                
+                const size = Math.random() * 1.5 + 0.5;
+                const left = Math.random() * 100;
+                const animationDuration = Math.random() * 10 + 5;
+                const animationDelay = Math.random() * 5;
+                
+                snowflake.style.left = `${left}vw`;
+                snowflake.style.fontSize = `${size}em`;
+                snowflake.style.animationDuration = `${animationDuration}s`;
+                snowflake.style.animationDelay = `${animationDelay}s`;
+                
+                snowflakesContainer.appendChild(snowflake);
+            }
+        }
+        
+        // Создание звездного неба
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            const starCount = 200;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                
+                const size = Math.random() * 3 + 1;
+                const left = Math.random() * 100;
+                const top = Math.random() * 100;
+                const opacity = Math.random() * 0.7 + 0.3;
+                const animationDuration = Math.random() * 5 + 3;
+                const animationDelay = Math.random() * 5;
+                
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+                star.style.left = `${left}vw`;
+                star.style.top = `${top}vh`;
+                star.style.opacity = opacity;
+                star.style.animationDuration = `${animationDuration}s`;
+                star.style.animationDelay = `${animationDelay}s`;
+                
+                starsContainer.appendChild(star);
+            }
+        }
+        
+        // Обратный отсчет до Нового года
+        function updateCountdown() {
+            const now = new Date();
+            const nextYear = now.getFullYear() + 1;
+            const newYear = new Date(`January 1, ${nextYear} 00:00:00`);
+            const diff = newYear - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Плавная прокрутка для навигации
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    
+                    // Закрытие мобильного меню после клика
+                    if (window.innerWidth <= 768) {
+                        navLinks.classList.remove('active');
+                    }
+                }
+            });
+        });
+        
+        // Мобильное меню
+        const mobileMenu = document.getElementById('mobileMenu');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Изменение навигации при прокрутке
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Анимация появления элементов при прокрутке
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        });
+        
+        // Обработка формы
+        const contactForm = document.querySelector('.contact-form');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Анимация отправки
+            const submitBtn = this.querySelector('.btn');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Отправка...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                // Имитация успешной отправки
+                submitBtn.textContent = '✓ Отправлено!';
+                submitBtn.style.background = 'linear-gradient(135deg, #2E8B57 0%, #3CB371 100%)';
+                
+                // Показ сообщения об успехе
+                const successMessage = document.createElement('div');
+                successMessage.style.cssText = `
+                    position: fixed;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    background: linear-gradient(135deg, rgba(212, 175, 55, 0.95) 0%, rgba(26, 31, 60, 0.95) 100%);
+                    color: white;
+                    padding: 30px 50px;
+                    border-radius: 20px;
+                    text-align: center;
+                    z-index: 10000;
+                    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+                    border: 2px solid var(--gold);
+                    backdrop-filter: blur(10px);
+                `;
+                successMessage.innerHTML = `
+                    <h3 style="color: var(--deep-blue); margin-bottom: 15px;">Спасибо!</h3>
+                    <p>Ваше новогоднее пожелание успешно отправлено!</p>
+                    <p style="margin-top: 15px; font-size: 1rem;">Пусть все ваши желания сбудутся в новом году! 🎄</p>
+                `;
+                document.body.appendChild(successMessage);
+                
+                // Удаление сообщения через 3 секунды
+                setTimeout(() => {
+                    successMessage.remove();
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                    submitBtn.style.background = '';
+                    contactForm.reset();
+                }, 3000);
+            }, 1500);
+        });
+        
+        // Добавление эффекта параллакса для звезд
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const stars = document.querySelector('.stars');
+            stars.style.transform = `translateY(${scrolled * 0.5}px)`;
+        });
+        
+        // Анимация хрустального шара при наведении
+        const crystalBall = document.querySelector('.crystal-ball');
+        if (crystalBall) {
+            crystalBall.addEventListener('mouseenter', () => {
+                crystalBall.style.animation = 'float 3s ease-in-out infinite, rotate 20s linear infinite';
+            });
+            
+            crystalBall.addEventListener('mouseleave', () => {
+                crystalBall.style.animation = 'float 6s ease-in-out infinite';
+            });
+        }
+        
+        // Случайные искры на элементах
+        function createSparks() {
+            const elements = document.querySelectorAll('.tradition-card, .greeting-card, .countdown-item');
+            
+            elements.forEach(element => {
+                setInterval(() => {
+                    if (Math.random() > 0.7) {
+                        const spark = document.createElement('div');
+                        spark.style.cssText = `
+                            position: absolute;
+                            width: 4px;
+                            height: 4px;
+                            background: var(--gold-light);
+                            border-radius: 50%;
+                            pointer-events: none;
+                            z-index: 5;
+                            animation: sparkle 1s ease-out;
+                        `;
+                        
+                        const rect = element.getBoundingClientRect();
+                        const x = Math.random() * rect.width;
+                        const y = Math.random() * rect.height;
+                        
+                        spark.style.left = `${x}px`;
+                        spark.style.top = `${y}px`;
+                        
+                        element.appendChild(spark);
+                        
+                        setTimeout(() => {
+                            spark.remove();
+                        }, 1000);
+                    }
+                }, 2000);
+            });
+        }
+        
+        // Добавление стилей для искр
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes sparkle {
+                0% { transform: scale(0); opacity: 0; }
+                50% { transform: scale(1); opacity: 1; }
+                100% { transform: scale(0); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+        
+        // Инициализация при загрузке страницы
+        document.addEventListener('DOMContentLoaded', function() {
+            createSnowflakes();
+            createStars();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            createSparks();
+            
+            // Активируем первоначальные fade-in элементы
+            const initialFadeElements = document.querySelectorAll('.fade-in');
+            initialFadeElements.forEach(element => {
+                element.classList.add('active');
+            });
+            
+            // Добавляем эффект мерцания для заголовка
+            const headerTitle = document.querySelector('.header-title');
+            setInterval(() => {
+                headerTitle.style.textShadow = `
+                    0 0 20px rgba(212, 175, 55, ${0.5 + Math.random() * 0.5}),
+                    0 0 40px rgba(212, 175, 55, ${0.3 + Math.random() * 0.3})
+                `;
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
